@@ -3,14 +3,16 @@
 set -eu -o pipefail
 shopt -s inherit_errexit
 
-VERSION="1.12.0 (2026-10-30)"
+VERSION="1.13.0 (2026-12-17)"
 
 CA_PUB_FILE="@pkgdatadir@/known_hosts-HPCI-SSH_CA.txt"
+HPCI_KEY_REVOCATION_LIST="@pkgdatadir@/HPCI-key_revocation_lists"
 
 # ssh options for hpcissh,hpciscp,hpcisftp
 KNOWN_HOSTS_OPT=("-o" "UserKnownHostsFile=\"${HOME}/.ssh/known_hosts\" \"${CA_PUB_FILE}\"")
 SSH_BASIC_OPTS=("-o" "PreferredAuthentications=keyboard-interactive")
 SSH_BASIC_OPTS+=("-o" "NumberOfPasswordPrompts=1")
+SSH_BASIC_OPTS+=("-o" "RevokedHostKeys=\"${HPCI_KEY_REVOCATION_LIST}\"")
 SSH_OPTS=()
 
 # for hpcissh
