@@ -18,6 +18,7 @@ CHECK_LIST_FILES=(
     /opt/hpcissh-clients/share/hpcissh/oidc-agent-v4_hpci-pubclients.config
     /opt/hpcissh-clients/share/hpcissh/oidc-agent_hpci-main.conf
     /opt/hpcissh-clients/share/hpcissh/oidc-agent_hpci-sub.conf
+    /opt/hpcissh-clients/share/hpcissh/HPCI-key_revocation_lists
     /opt/oidc-agent/usr/lib/x86_64-linux-gnu/liboidc-agent.so.*
 )
 

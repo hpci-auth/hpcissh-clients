@@ -1,7 +1,8 @@
 DATA = known_hosts-HPCI-SSH_CA.txt \
 	oidc-agent_hpci-main.conf \
 	oidc-agent_hpci-sub.conf \
-	oidc-agent-v4_hpci-pubclients.config
+	oidc-agent-v4_hpci-pubclients.config \
+	HPCI-key_revocation_lists
 
 include ../config.mk
 

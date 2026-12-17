@@ -532,6 +532,12 @@ sudo hpcissh-append-ssh-ca --system --update
 hpcissh-append-ssh-ca --user --update
 ```
 
+### Key Revocation File
+
+No changes are needed for the default configuration.
+
+The public keys of decommissioned SSH servers are registered in `HPCI-key_revocation_lists`. This file is configured to be loaded automatically when commands are executed.
+
 ### Issuer Profiles for oidc-agent
 
 **No changes needed** for default settings.
