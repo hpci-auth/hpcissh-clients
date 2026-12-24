@@ -1,10 +1,10 @@
 # Release note for hpcissh-clients
 
-## version 1.13.0 (2026-12-17)
+## version 1.13.0 (2026-12-24)
 
 - New feature
   - Support Key Revocation List
-  - Added KRL file data/HPCI-key_revocation_lists (created 2026-12-01)
+  - Added KRL file data/HPCI-key_revocation_lists (created 2026-12-24)
 
 ## version 1.12.0 (2026-10-30)
 

@@ -3,7 +3,7 @@
 set -eu -o pipefail
 shopt -s inherit_errexit
 
-VERSION="1.13.0 (2026-12-17)"
+VERSION="1.13.0 (2026-12-24)"
 
 CA_PUB_FILE="@pkgdatadir@/known_hosts-HPCI-SSH_CA.txt"
 HPCI_KEY_REVOCATION_LIST="@pkgdatadir@/HPCI-key_revocation_lists"
